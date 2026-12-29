@@ -1,5 +1,5 @@
 <div align="center">
 
-<img src="profile-v2.svg" alt="Sacha Nottet, Breaking Frame" />
+<a href="https://breakingframe.studio/"><img src="banner.svg" alt="Sacha Nottet, breakingframe.studio" width="100%" /></a>
 
 </div>
